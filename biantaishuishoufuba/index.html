@@ -1,0 +1,933 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>变态水手服_变态水手服品牌官网_水手服穿搭与设计_日系制服文化</title>
+<meta name="description" content="变态水手服品牌官方网站，专注水手服设计、日系制服穿搭与校园制服文化，提供变态水手服新品资讯、搭配指南与品牌故事。">
+<meta name="keywords" content="变态水手服,水手服,日系制服,校园制服,水手服穿搭">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.biantai-shuishoufu.com/">
+<style>
+:root{
+  --brand:#2f5d8c;
+  --brand-2:#4a86c4;
+  --brand-deep:#1d3c5e;
+  --accent:#d1607a;
+  --accent-soft:#f5dfe4;
+  --ink:#1f2733;
+  --ink-2:#4a5567;
+  --line:#dbe4ee;
+  --bg:#f3f7fb;
+  --bg-2:#e7eff7;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(31,58,90,.09);
+  --shadow-hover:0 16px 38px rgba(31,58,90,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;transition:color .2s;}
+a:hover,a:focus{color:var(--accent);}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--brand-deep);}
+h1{font-size:clamp(1.6rem,4.2vw,2.7rem);letter-spacing:.02em;}
+h2{font-size:clamp(1.35rem,3vw,2rem);}
+h3{font-size:clamp(1.1rem,2.2vw,1.35rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+ul{margin:0 0 1em;padding-left:1.2em;color:var(--ink-2);}
+.wrap{width:92%;max-width:1180px;margin:0 auto;}
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+.section-head{max-width:780px;margin-bottom:2rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  color:var(--brand);background:var(--white);border:1px solid var(--line);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:.9rem;font-weight:600;
+}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;
+  padding:.72rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  transition:background .22s,transform .22s,box-shadow .22s;font-family:inherit;
+}
+.btn:hover,.btn:focus-visible{background:var(--accent);color:#fff;transform:translateY(-2px);box-shadow:0 10px 22px rgba(209,96,122,.28);}
+.btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand);}
+.btn.ghost:hover,.btn.ghost:focus{background:var(--brand);color:#fff;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-deep);letter-spacing:.02em;}
+.logo .mark{
+  width:36px;height:36px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+nav.main ul{display:flex;gap:1.35rem;list-style:none;margin:0;padding:0;align-items:center;}
+nav.main a{font-size:.94rem;font-weight:500;color:var(--ink-2);padding:.25rem 0;border-bottom:2px solid transparent;}
+nav.main a:hover,nav.main a:focus{color:var(--brand);border-bottom-color:var(--brand);}
+.nav-tools{display:flex;align-items:center;gap:.6rem;}
+.search-box{position:relative;display:flex;align-items:center;}
+.search-box input{
+  width:170px;padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.86rem;font-family:inherit;background:var(--bg);color:var(--ink);transition:width .25s,border-color .2s;
+}
+.search-box input:focus{width:220px;border-color:var(--brand);background:#fff;outline:none;}
+.toggle-btn{
+  display:none;background:var(--bg);border:1px solid var(--line);border-radius:10px;
+  width:44px;height:40px;cursor:pointer;align-items:center;justify-content:center;
+  font-size:1.2rem;color:var(--brand-deep);
+}
+/* search feedback */
+.search-hint{
+  position:absolute;top:calc(100% + 8px);right:0;width:280px;background:#fff;
+  border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);
+  padding:.8rem .9rem;font-size:.84rem;display:none;z-index:80;
+}
+.search-hint.show{display:block;}
+.search-hint b{color:var(--accent);}
+.search-hint a{display:block;padding:.3rem 0;color:var(--ink-2);}
+.search-hint a:hover{color:var(--brand);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 85% -10%,var(--bg-2),transparent 65%),
+    linear-gradient(160deg,#eef4fa 0%,#f6f1f4 100%);
+  padding:clamp(3rem,7vw,5.4rem) 0 clamp(2.6rem,6vw,4.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center;}
+.hero h1 span{color:var(--accent);}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.1rem);max-width:34rem;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:1.4rem;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;margin-top:2.2rem;list-style:none;padding:0;}
+.hero-stats li{display:flex;flex-direction:column;}
+.hero-stats strong{font-size:1.55rem;color:var(--brand);line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:var(--ink-2);letter-spacing:.04em;}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);object-fit:cover;aspect-ratio:4/5;width:100%;}
+.hero-badge{
+  position:absolute;bottom:-18px;left:-14px;background:#fff;border-radius:14px;
+  padding:.75rem 1.1rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2);
+  border-left:4px solid var(--accent);
+}
+.hero-badge b{color:var(--brand-deep);display:block;font-size:.95rem;}
+
+/* Chips / tags filter */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.8rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.86rem;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+
+/* Cards */
+.grid{display:grid;gap:1.5rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);
+  overflow:hidden;border:1px solid rgba(219,228,238,.7);
+  display:flex;flex-direction:column;
+  transition:transform .26s,box-shadow .26s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1;}
+.card-tag{font-size:.74rem;letter-spacing:.12em;color:var(--accent);font-weight:700;margin-bottom:.4rem;}
+.card h3{font-size:1.08rem;margin-bottom:.45rem;}
+.card p{font-size:.9rem;margin-bottom:1rem;flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:var(--ink-2);}
+.card.hide{display:none;}
+
+/* About split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.85rem;}
+.feature-list li{
+  background:#fff;border-radius:12px;padding:.9rem 1.1rem;border-left:4px solid var(--brand-2);
+  box-shadow:0 3px 12px rgba(31,58,90,.05);font-size:.92rem;color:var(--ink-2);
+}
+.feature-list b{color:var(--brand-deep);display:block;color:var(--brand-deep);}
+
+/* Lookbook */
+.lookbook{background:linear-gradient(180deg,#fff 0%,#f3f7fb 100%);}
+.look-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.look-grid figure{margin:0;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;}
+.look-grid figure:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.look-grid img{aspect-ratio:3/4;object-fit:cover;}
+.look-grid figcaption{padding:.8rem 1rem 1rem;font-size:.86rem;color:var(--ink-2);}
+.look-grid figcaption b{display:block;color:var(--brand-deep);font-size:.95rem;margin-bottom:.15rem;}
+
+/* Numbers / timeline */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1.1rem;}
+.timeline li{
+  display:grid;grid-template-columns:84px 1fr;gap:1.1rem;background:#fff;
+  border-radius:12px;padding:1.05rem 1.2rem;box-shadow:0 3px 14px rgba(31,58,90,.06);
+}
+.timeline .year{font-weight:800;color:var(--accent);font-size:1.02rem;}
+.timeline p{margin:0;font-size:.9rem;}
+.timeline b{color:var(--brand-deep);}
+
+/* Actions row */
+.action-row{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.4rem;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  padding:.5rem 1rem;border-radius:999px;font-size:.86rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);}
+.icon-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#a83c56;font-weight:600;}
+
+/* FAQ */
+.faq-item{background:#fff;border-radius:12px;margin-bottom:.8rem;box-shadow:0 3px 12px rgba(31,58,90,.05);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.3rem;
+  font-size:.98rem;font-weight:600;color:var(--brand-deep);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand);flex:none;transition:transform .25s;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.3rem;}
+.faq-a p{padding-top:.2rem;padding-bottom:1rem;margin:0;font-size:.9rem;}
+.faq-item.open .faq-a{max-height:320px;}
+
+/* Testimonials */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.quote{background:#fff;border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);display:flex;flex-direction:column;}
+.quote p{font-size:.92rem;flex:1;}
+.quote-author{display:flex;align-items:center;gap:.7rem;margin-top:.8rem;}
+.quote-author .av{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;flex:none;}
+.quote-author b{font-size:.88rem;color:var(--brand-deep);display:block;}
+.quote-author span{font-size:.76rem;color:var(--ink-2);}
+
+/* Newsletter / CTA band */
+.band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 55%,var(--brand-2));
+  color:#fff;border-radius:22px;padding:clamp(2rem,5vw,3.2rem);position:relative;overflow:hidden;
+}
+.band::after{content:"";position:absolute;right:-60px;bottom:-90px;width:260px;height:260px;border-radius:50%;background:rgba(209,96,122,.28);}
+.band h2{color:#fff;position:relative;z-index:1;}
+.band p{color:#e6eef7;max-width:44rem;position:relative;z-index:1;}
+.band-form{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem;position:relative;z-index:1;}
+.band-form input{
+  flex:1 1 240px;padding:.78rem 1.1rem;border-radius:999px;border:none;
+  font-family:inherit;font-size:.92rem;color:var(--ink);
+}
+.band-form input:focus{outline:3px solid var(--accent-soft);}
+.band-msg{font-size:.86rem;margin-top:.7rem;color:#ffe1e8;min-height:1.2em;position:relative;z-index:1;}
+
+/* Footer */
+footer.site{background:#16263a;color:#c6d2e0;padding:clamp(2.4rem,5vw,3.6rem) 0 1.6rem;margin-top:1rem;}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+footer.site p{color:#a7b6c8;font-size:.88rem;}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.88rem;}
+footer.site a{color:#a7b6c8;}
+footer.site a:hover,footer.site a:focus{color:#fff;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#8fa1b6;}
+.tagcloud{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem;}
+.tagcloud a{background:rgba(255,255,255,.08);padding:.28rem .7rem;border-radius:999px;font-size:.78rem;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#16263a;color:#fff;padding:.72rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:200;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(22,38,58,.55);display:none;z-index:150;
+  align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem 1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-bottom:.6rem;}
+.modal p{font-size:.9rem;}
+.modal form{display:grid;gap:.7rem;margin-top:.9rem;}
+.modal input,.modal textarea{
+  width:100%;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.9rem;color:var(--ink);
+}
+.modal textarea{min-height:90px;resize:vertical;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.8rem;flex-wrap:wrap;}
+
+/* back to top */
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:100;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--accent);transform:translateY(-3px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem;}
+  .hero-figure{max-width:460px;}
+  .grid-3,.quotes{grid-template-columns:repeat(2,1fr);}
+  .look-grid{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .toggle-btn{display:inline-flex;}
+  nav.main{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.8rem 5%;box-shadow:0 14px 26px rgba(31,58,90,.1);
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;align-items:flex-start;gap:.2rem;}
+  nav.main li{width:100%;}
+  nav.main a{display:block;padding:.62rem 0;width:100%;border-bottom:1px solid var(--bg);}
+  .search-box input{width:130px;}
+  .search-box input:focus{width:150px;}
+  .grid-3,.grid-2,.quotes,.look-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.2rem;}
+  .timeline li{grid-template-columns:1fr;gap:.3rem;}
+  .split{gap:1.8rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  .search-hint{right:auto;left:0;}
+}
+@media (max-width:420px){
+  .search-box{display:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="变态水手服品牌首页">
+      <span class="mark" aria-hidden="true">水</span>
+      <span>变态水手服</span>
+    </a>
+    <button class="toggle-btn" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#collection">系列总览</a></li>
+        <li><a href="#lookbook">穿搭图鉴</a></li>
+        <li><a href="#craft">设计工艺</a></li>
+        <li><a href="#voices">穿着之声</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input type="search" id="siteSearch" placeholder="搜索系列 / 穿搭" aria-label="站内搜索">
+        <div class="search-hint" id="searchHint" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">品牌官方网站 · 2026 冬季新章</span>
+        <h1 id="heroTitle">变态水手服：把校园制服的传统，做成<span>可以日常穿着的设计语言</span></h1>
+        <p class="hero-lead">变态水手服自 2016 年创立以来，坚持以水手领、胸挡、百褶裙与水手结四条基本线为骨架，重组日系制服的经典比例。我们关注的是剪裁、面料与穿着者的日常，而不是猎奇。每一季，变态水手服都会围绕通勤、校园与轻旅三种场景推出新色，让水手服自然进入当代衣橱。</p>
+        <div class="hero-cta">
+          <a class="btn" href="#collection">查看 2026 冬季系列</a>
+          <a class="btn ghost" href="#lookbook">浏览穿搭图鉴</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>10 年</strong><span>水手服设计积累</span></li>
+          <li><strong>46 款</strong><span>在售水手服版型</span></li>
+          <li><strong>12 城</strong><span>线下试穿门店</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=70" alt="变态水手服冬季主推款水手领长袖上衣搭配深蓝百褶裙" width="900" height="1125" loading="eager">
+        <figcaption class="hero-badge"><b>2026 冬季主推</b>「静海」水手领两件套 · 雾蓝 / 藏青双色</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="section" id="story" aria-labelledby="storyTitle">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">品牌故事</span>
+        <h2 id="storyTitle">从一间裁缝工作室开始的水手服实验</h2>
+        <p>变态水手服的起点并不宏大。2016 年，三位分别来自服装工程、插画与校园社团的年轻人，在一间不足三十平方米的裁缝工作室里，开始拆解旧式水手服的版型。他们发现，真正让一件水手服好看的，不是夸张的改动，而是领口弧线、胸挡比例与裙摆褶宽三者之间的精确关系。</p>
+        <p>这个名字带着一点自嘲式的执拗：对细节的坚持到了近乎“变态”的程度。变态水手服因此把每一条缝线、每一处内衬、每一颗纽扣都当作设计的一部分，用近乎苛刻的标准要求自己。十余年间，品牌从工作室走向独立门店，但样衣仍需经过至少七轮穿着测试才能进入量产。</p>
+        <ul class="feature-list">
+          <li><b>版型先行</b>每季先做三版纸样，经不同身形的样衣模特实测后再定版，确保水手领在肩颈处不空不勒。</li>
+          <li><b>面料为骨</b>羊毛混纺与棉涤斜纹双线并行，兼顾垂坠感与垂洗后的回弹，减少变形与起球。</li>
+          <li><b>克制的识别度</b>不用大 logo，用领线角度、胸挡高度与水手结织法形成可被识别的品牌语言。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=900&q=70" alt="变态水手服裁缝工作室内悬挂的水手服样衣与面料样卡" width="900" height="720" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Collection -->
+  <section class="section" id="collection" aria-labelledby="collectionTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">系列总览</span>
+        <h2 id="collectionTitle">变态水手服 2026 冬季系列</h2>
+        <p>本季变态水手服围绕「静海」「旧校舍」「夜行列车」三条线索展开，从日常通勤到周末出游，都能找到对应厚度的水手服方案。点击下方标签可按场景筛选。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="按场景筛选系列">
+        <button class="chip active" data-filter="all">全部系列</button>
+        <button class="chip" data-filter="commute">通勤日常</button>
+        <button class="chip" data-filter="campus">校园复刻</button>
+        <button class="chip" data-filter="travel">轻旅出行</button>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-cat="commute">
+          <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=700&q=70" alt="变态水手服静海系列雾蓝水手领衬衫与灰色百褶裙" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">通勤日常</span>
+            <h3>静海 · 雾蓝水手领衬衫</h3>
+            <p>低饱和雾蓝配米灰胸挡线，领口内收 3 度，久坐办公不显拘谨；衬衫下摆加长，可自然外穿。</p>
+            <div class="card-meta"><span>参考价 ¥468</span><span>3 色可选</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="campus">
+          <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=700&q=70" alt="变态水手服旧校舍系列藏青水手服上衣与白色水手结" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">校园复刻</span>
+            <h3>旧校舍 · 藏青两件套</h3>
+            <p>复刻九十年代水手服比例，胸挡加宽 1.5 厘米，配可拆卸白色水手结，适合社团与主题拍摄。</p>
+            <div class="card-meta"><span>参考价 ¥598</span><span>含裙装</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=70" alt="变态水手服夜行列车系列轻量水手服外套与斜挎包" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">轻旅出行</span>
+            <h3>夜行列车 · 轻量水手外套</h3>
+            <p>防风平纹面料，水手领改为可翻立两用结构，单件 420 克，适配高铁与短途徒步。</p>
+            <div class="card-meta"><span>参考价 ¥689</span><span>可折叠收纳</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="commute">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=70" alt="变态水手服灰调水手服针织上衣搭配阔腿长裤" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">通勤日常</span>
+            <h3>静海 · 灰调针织水手衫</h3>
+            <p>精梳棉混纺针织，水手领以罗纹收口，落肩剪裁搭配西装裤也不违和，是冬季叠穿主力。</p>
+            <div class="card-meta"><span>参考价 ¥429</span><span>2 色可选</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="campus">
+          <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=700&q=70" alt="变态水手服旧校舍系列白色水手服上衣配深色百褶裙" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">校园复刻</span>
+            <h3>旧校舍 · 白帆短款上衣</h3>
+            <p>短款上衣配高腰百褶裙，视觉拉长腿部比例；内衬加厚避免透色，配有暗袋可放校园卡。</p>
+            <div class="card-meta"><span>参考价 ¥518</span><span>含腰带</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel">
+          <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=700&q=70" alt="变态水手服夜行列车系列水手服风衣在户外场景中穿着" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">轻旅出行</span>
+            <h3>夜行列车 · 长风衣水手领</h3>
+            <p>及膝长度风衣，后领保留水手领弧线，内藏抽绳可调腰线；适合秋冬交界的气温波动。</p>
+            <div class="card-meta"><span>参考价 ¥899</span><span>防泼水</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lookbook -->
+  <section class="section lookbook" id="lookbook" aria-labelledby="lookTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">穿搭图鉴</span>
+        <h2 id="lookTitle">水手服的四种日常打开方式</h2>
+        <p>水手服并不只属于某种特定场合。变态水手服整理了四种被反复验证的搭配思路，从上学、通勤到周末短途，都能保持整体松弛。</p>
+      </div>
+      <div class="look-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=600&q=70" alt="变态水手服短款水手服上衣搭配牛仔外套的休闲造型" width="600" height="800" loading="lazy">
+          <figcaption><b>叠穿外套</b>短款水手服配牛仔外套，领口露出水手结即可保留识别度。</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1467043237213-65f2da53396f?auto=format&fit=crop&w=600&q=70" alt="变态水手服水手服上衣搭配针织开衫与半身裙" width="600" height="800" loading="lazy">
+          <figcaption><b>针织过渡</b>水手领开衫内搭白衬衫，是秋冬交替最稳妥的组合。</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=600&q=70" alt="变态水手服轻量水手服外套搭配长裤与斜挎包出行" width="600" height="800" loading="lazy">
+          <figcaption><b>轻旅出行</b>水手领外套配直筒长裤，减少裙装束缚，适合长时间步行。</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1485125639709-a60c3a500bf1?auto=format&fit=crop&w=600&q=70" alt="变态水手服深色水手服搭配乐福鞋的校园风格" width="600" height="800" loading="lazy">
+          <figcaption><b>校园复刻</b>藏青两件套配乐福鞋与短袜，是社团活动的经典搭配。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section class="section" id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">设计工艺</span>
+        <h2 id="craftTitle">一件变态水手服要经过多少道工序</h2>
+        <p>从纸样到成衣，变态水手服的每件单品平均经历 26 道工序。下面这条时间线记录了其中最关键的六个节点。</p>
+      </div>
+      <ul class="timeline">
+        <li><span class="year">01 纸样</span><p><b>领弧与肩线校准。</b>水手领的弧线需与人体肩颈曲线吻合，团队会在三版纸样之间反复比对，确保低头、抬手时不产生空档。</p></li>
+        <li><span class="year">02 面料</span><p><b>面料预缩与配比。</b>羊毛混纺需先做预缩处理，棉涤斜纹则要测试反复水洗后的尺寸稳定性，控制缩率在 1.5% 以内。</p></li>
+        <li><span class="year">03 裁剪</span><p><b>对条对格。</b>百褶裙的褶皱位置与上衣胸挡线需保持呼应，裁剪时要预留褶量，避免成品裙摆宽度不均。</p></li>
+        <li><span class="year">04 缝制</span><p><b>褶位定型。</b>高温定型褶是水手服保持轮廓的关键步骤，变态水手服采用双道定型，让褶皱在多次穿着后仍保持锋利。</p></li>
+        <li><span class="year">05 试穿</span><p><b>七轮实测。</b>样衣交由不同身形的模特试穿，记录肩线、腰线、领口三处的活动余量，通过后才进入量产。</p></li>
+        <li><span class="year">06 质检</span><p><b>逐件复核。</b>成品需通过线头、纽扣牢度、内衬平整度三项检查，不合格件一律返工，不进入门店。</p></li>
+      </ul>
+      <div class="action-row">
+        <button class="icon-btn" id="likeBtn" aria-pressed="false">♡ 喜欢这篇设计笔记 <span id="likeCount">328</span></button>
+        <button class="icon-btn" id="favBtn" aria-pressed="false">☆ 收藏工艺清单</button>
+        <button class="icon-btn" id="copyBtn">🔗 复制本页链接</button>
+        <button class="icon-btn" id="shareBtn">↗ 分享给同好</button>
+        <button class="icon-btn" id="entryBtn">✍ 投稿穿搭照</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section class="section" id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">穿着之声</span>
+        <h2 id="voicesTitle">来自穿着者的真实反馈</h2>
+        <p>变态水手服每年会收集超过两千份穿着问卷，这些反馈会直接进入下一季的版型修正。以下为部分公开回访记录。</p>
+      </div>
+      <div class="quotes">
+        <div class="quote">
+          <p>“我身高 158，一直担心水手服显肩宽。静海系列的领口内收做得很克制，搭阔腿裤上班也没人觉得奇怪。”</p>
+          <div class="quote-author"><span class="av" aria-hidden="true">林</span><div><b>林同学</b><span>杭州 · 通勤穿着 8 个月</span></div></div>
+        </div>
+        <div class="quote">
+          <p>“旧校舍两件套的胸挡比例非常准确，拍摄社团纪念照时，朋友说像从老照片里走出来的。”</p>
+          <div class="quote-author"><span class="av" aria-hidden="true">周</span><div><b>周同学</b><span>成都 · 校园社团</span></div></div>
+        </div>
+        <div class="quote">
+          <p>“夜行列车外套我带去北方出差，防风够用，折叠后塞进背包侧袋也不占地方，是这次出行的意外收获。”</p>
+          <div class="quote-author"><span class="av" aria-hidden="true">陈</span><div><b>陈女士</b><span>厦门 · 轻旅爱好者</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于变态水手服，你可能想知道</h2>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">变态水手服的版型适合日常穿着吗？</button>
+          <div class="faq-a"><p>适合。品牌将水手服的领口、胸挡与裙褶比例做了日常化调整，弱化制服感的同时保留核心识别元素。通勤系列还提供长裤与针织搭配方案，可根据场合自由组合。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">水手服面料如何清洗和保养？</button>
+          <div class="faq-a"><p>羊毛混纺建议冷水手洗或干洗，避免高温烘干；棉涤斜纹可机洗，但需装入洗衣袋并选择轻柔模式。百褶裙晾晒时用夹子固定褶位，可延长定型褶的使用寿命。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何选择合适的尺码？</button>
+          <div class="faq-a"><p>建议先测量肩宽与胸围，再对照详情页的尺码表选择。若在两码之间犹豫，通勤系列可选大一码获得更松弛的落肩效果；校园复刻系列则建议按实际尺码选择，以保证胸挡比例准确。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线下门店可以试穿吗？</button>
+          <div class="faq-a"><p>可以。变态水手服目前在 12 座城市设有试穿门店，提供当季全系列试穿服务。建议提前通过官方渠道预约，以便门店准备对应尺码与配色。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新品通常什么时候上新？</button>
+          <div class="faq-a"><p>品牌保持每年两次主线更新，分别在三月与九月；冬季会追加一次限定配色。订阅下方品牌通讯，可在上新前收到通知。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter band -->
+  <section class="section" aria-labelledby="bandTitle">
+    <div class="wrap">
+      <div class="band">
+        <h2 id="bandTitle">订阅变态水手服品牌通讯</h2>
+        <p>每期一封，包含新品预览、版型解析与线下试穿活动信息。我们不会频繁打扰，你也可以随时退订。</p>
+        <form class="band-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn" type="submit">立即订阅</button>
+        </form>
+        <div class="band-msg" id="subMsg" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>变态水手服</h3>
+        <p>专注水手服设计、日系制服版型研究与校园制服文化记录。以克制的设计语言，让水手服自然进入当代日常。</p>
+        <div class="tagcloud">
+          <a href="#collection">水手服</a>
+          <a href="#story">日系制服</a>
+          <a href="#lookbook">水手服穿搭</a>
+          <a href="#craft">百褶裙工艺</a>
+        </div>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#collection">系列总览</a></li>
+          <li><a href="#lookbook">穿搭图鉴</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">尺码与试穿</a></li>
+          <li><a href="#faq">清洗保养</a></li>
+          <li><a href="#craft">设计工艺</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>合作邮箱：hello@biantai-shuishoufu.com</li>
+          <li>客服时间：周一至周六 10:00–19:00</li>
+          <li>试穿预约：12 城门店可查</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 变态水手服 品牌官方网站 · 保留所有权利</span>
+      <span>水手服设计 · 日系制服文化 · 校园制服记录</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="entryModal" role="dialog" aria-modal="true" aria-labelledby="entryTitle">
+  <div class="modal">
+    <h3 id="entryTitle">投稿你的水手服穿搭</h3>
+    <p>欢迎分享你的变态水手服搭配照片与穿着感受，我们会挑选部分投稿展示在穿搭图鉴中。</p>
+    <form id="entryForm">
+      <input type="text" placeholder="你的昵称" aria-label="昵称" required>
+      <textarea placeholder="简单描述你的搭配思路与穿着场景" aria-label="搭配描述" required></textarea>
+      <div class="modal-actions">
+        <button type="button" class="btn ghost" id="entryCancel">取消</button>
+        <button type="submit" class="btn">提交投稿</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "变态水手服",
+  "alternateName": "变态水手服品牌官网",
+  "url": "https://www.biantai-shuishoufu.com/",
+  "description": "变态水手服是专注水手服设计、日系制服穿搭与校园制服文化的品牌，提供水手服新品、搭配指南与设计工艺解析。",
+  "foundingDate": "2016",
+  "logo": "https://www.biantai-shuishoufu.com/logo.png",
+  "sameAs": [
+    "https://www.biantai-shuishoufu.com/lookbook",
+    "https://www.biantai-shuishoufu.com/story"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "变态水手服官方网站",
+  "url": "https://www.biantai-shuishoufu.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.biantai-shuishoufu.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕' : '☰';
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        if(window.innerWidth <= 768){
+          mainNav.classList.remove('open');
+          navToggle.setAttribute('aria-expanded','false');
+          navToggle.textContent = '☰';
+        }
+      });
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Search */
+  var searchInput = document.getElementById('siteSearch');
+  var searchHint = document.getElementById('searchHint');
+  var keywords = ['静海水手领','旧校舍两件套','夜行列车外套','针织水手衫','百褶裙工艺','水手结打法'];
+  if(searchInput){
+    searchInput.addEventListener('input', function(){
+      var v = searchInput.value.trim();
+      if(!v){
+        searchHint.classList.remove('show');
+        searchHint.innerHTML = '';
+        return;
+      }
+      var hits = keywords.filter(function(k){ return k.indexOf(v) !== -1 || v.indexOf(k) !== -1; });
+      if(!hits.length){
+        hits = keywords.filter(function(k){ return k.toLowerCase().indexOf(v.toLowerCase()) !== -1; });
+      }
+      if(hits.length){
+        searchHint.innerHTML = '找到 <b>' + hits.length + '</b> 个相关条目：' + hits.map(function(h){
+          return '<a href="#collection">' + h + '</a>';
+        }).join('');
+      }else{
+        searchHint.innerHTML = '暂未匹配「<b>' + v.replace(/[<>]/g,'') + '</b>」，可尝试“静海”“旧校舍”“夜行列车”。';
+      }
+      searchHint.classList.add('show');
+    });
+    document.addEventListener('click', function(e){
+      if(!searchHint.contains(e.target) && e.target !== searchInput){
+        searchHint.classList.remove('show');
+      }
+    });
+  }
+
+  /* Filter */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.classList.toggle('hide', !show);
+      });
+    });
+  });
+
+  /* Like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  if(likeBtn){
+    likeBtn.addEventListener('click', function(){
+      liked = !liked;
+      var n = parseInt(likeCount.textContent, 10);
+      likeCount.textContent = liked ? n + 1 : n - 1;
+      likeBtn.classList.toggle('on', liked);
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      likeBtn.firstChild.textContent = liked ? '♥ 已喜欢这篇设计笔记 ' : '♡ 喜欢这篇设计笔记 ';
+      showToast(liked ? '感谢喜欢，已记录你的反馈' : '已取消喜欢');
+    });
+  }
+
+  /* Favorite */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  if(favBtn){
+    favBtn.addEventListener('click', function(){
+      faved = !faved;
+      favBtn.classList.toggle('on', faved);
+      favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      favBtn.textContent = faved ? '★ 已收藏工艺清单' : '☆ 收藏工艺清单';
+      showToast(faved ? '已收藏工艺清单' : '已取消收藏');
+    });
+  }
+
+  /* Copy link */
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ showToast('页面链接已复制'); }
+      function fail(){ showToast('复制失败，请手动复制地址栏链接'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(fail);
+      }else{
+        try{
+          var ta = document.createElement('textarea');
+          ta.value = url;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          done();
+        }catch(e){ fail(); }
+      }
+    });
+  }
+
+  /* Share */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var data = {
+        title: document.title,
+        text: '变态水手服 2026 冬季系列与穿搭图鉴',
+        url: window.location.href
+      };
+      if(navigator.share){
+        navigator.share(data).then(function(){
+          shareBtn.classList.add('on');
+          showToast('分享已发出');
+        }).catch(function(){});
+      }else{
+        showToast('可复制链接分享给同好');
+        shareBtn.classList.add('on');
+        setTimeout(function(){ shareBtn.classList.remove('on'); }, 2000);
+      }
+    });
+  }
+
+  /* Entry modal */
+  var entryBtn = document.getElementById('entryBtn');
+  var entryModal = document.getElementById('entryModal');
+  var entryCancel = document.getElementById('entryCancel');
+  var entryForm = document.getElementById('entryForm');
+  function openModal(){ entryModal.classList.add('show'); }
+  function closeModal(){ entryModal.classList.remove('show'); }
+  if(entryBtn){ entryBtn.addEventListener('click', openModal); }
+  if(entryCancel){ entryCancel.addEventListener('click', closeModal); }
+  if(entryModal){
+    entryModal.addEventListener('click', function(e){
+      if(e.target === entryModal) closeModal();
+    });
+  }
+  if(entryForm){
+    entryForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      closeModal();
+      entryForm.reset();
+      showToast('投稿已收到，感谢你的分享');
+    });
+  }
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && entryModal.classList.contains('show')) closeModal();
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        var b = i.querySelector('.faq-q');
+        if(b) b.setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Subscribe */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  if(subForm){
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var v = subEmail.value.trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+      if(!ok){
+        subMsg.textContent = '请输入有效的邮箱地址后再订阅。';
+        subEmail.focus();
+        return;
+      }
+      subMsg.textContent = '订阅成功，下一期品牌通讯将发送至 ' + v;
+      subForm.reset();
+    });
+  }
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
